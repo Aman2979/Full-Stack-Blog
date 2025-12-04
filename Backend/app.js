@@ -11,7 +11,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 // Local Modules
-const errorController = require("./controllers/errorController");
+const errorController = require("./Controllers/errorController");
 const blogRouter = require("./routers/blogRouter");
 
 const MONGO_DB_URL = `mongodb+srv://${process.env.MONGO_DB_USERNAME}:${process.env.MONGO_DB_PASSWORD}@aman0001.w1coczr.mongodb.net/${process.env.MONGO_DB_DATABASE}`;
